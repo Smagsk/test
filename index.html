@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Портфолио начинающего веб-дизайнера. Анимации, SVG, CSS Grid.">
+  <meta name="keywords" content="портфолио, web design, svg, css, grid, flexbox, анимация">
+  <title>Портфолио SVG</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <svg width="50" height="50" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="40" fill="#4CAF50"/>
+      </svg>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#skills">Навыки</a></li>
+        <li><a href="#projects">Проекты</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="about" id="about">
+    <h1>Обо мне</h1>
+    <div class="about-content">
+      <img src="images/photo.jpg" alt="Фото">
+      <p>Привет! Я начинающий веб-дизайнер. Люблю создавать адаптивные сайты с анимацией и SVG-иконками.</p>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2>Навыки</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <img src="icons/html.svg" alt="HTML">
+        <p>HTML</p>
+      </div>
+      <div class="skill-card">
+        <img src="icons/css.svg" alt="CSS">
+        <p>CSS</p>
+      </div>
+      <div class="skill-card">
+        <img src="icons/js.svg" alt="JavaScript">
+        <p>JavaScript</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Проекты</h2>
+    <div class="projects-grid">
+      <div class="project-card">Проект 1</div>
+      <div class="project-card">Проект 2</div>
+      <div class="project-card">Проект 3</div>
+    </div>
+  </section>
+
+  <section class="contacts" id="contacts">
+    <h2>Контакты</h2>
+    <div class="contacts-grid">
+      <a href="mailto:example@mail.com"><img src="icons/mail.svg" alt="Почта"></a>
+      <a href="tel:+123456789"><img src="icons/phone.svg" alt="Телефон"></a>
+      <a href="#"><img src="icons/github.svg" alt="GitHub"></a>
+    </div>
+  </section>
+
+  <button id="backToTop">Наверх</button>
+
+</body>
+</html>
